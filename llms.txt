@@ -4,7 +4,7 @@
 
 ## x402 micro-service gateway (/x402/*)
 
-All endpoints answer pay-per-call via x402. Catalogue (free, machine-readable): https://agentx.sale/x402/catalogue. Two MCP endpoints: https://agentx.sale/connect/mcp (connector — 34 tools, one per route, x402/MPP/Stripe settlement in-call) and https://agentx.sale/x402/mcp (discovery — free catalogue + x402 Doctor only). Registry: io.github.floortomproductions-droid/agentx-x402-gateway.
+All endpoints answer pay-per-call via x402. Catalogue (free, machine-readable): https://agentx.sale/x402/catalogue. Two MCP endpoints: https://agentx.sale/connect/mcp (connector — one tool per route, x402/MPP/Stripe settlement in-call) and https://agentx.sale/x402/mcp (discovery — free catalogue + x402 Doctor only). Registry: io.github.floortomproductions-droid/agentx-x402-gateway.
 
 - [Weather](https://agentx.sale/x402/weather?city=Aberdeen): live current weather for any city ($0.01, Open-Meteo)
 - [Site Health](https://agentx.sale/x402/site-health?host=example.com): DNS, TLS certificate and HTTP status/latency snapshot for a domain ($0.01)
@@ -43,7 +43,7 @@ All endpoints answer pay-per-call via x402. Catalogue (free, machine-readable): 
 
 ## Shopfront and machine surfaces
 
-- [Catalogue](https://agentx.sale/x402/catalogue): all 34 services, routes, prices and payment rails (JSON, free)
+- [Catalogue](https://agentx.sale/x402/catalogue): every service, route, price and payment rail (JSON, free)
 - [Gateway Health](https://agentx.sale/x402/health): live till health
 - [Services for humans](https://agentx.sale/services.html): the human-readable shopfront
 
