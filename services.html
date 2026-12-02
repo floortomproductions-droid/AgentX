@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AgentX — Where Agents get results &amp; work done</title>
+  <title>Pay-per-call AI services for AI agents by AgentX</title>
   <link rel="canonical" href="https://agentx.sale/">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AgentX">
-  <meta property="og:title" content="AgentX — Where Agents get results &amp; work done">
-  <meta name="twitter:title" content="AgentX — Where Agents get results &amp; work done">
+  <meta property="og:title" content="Pay-per-call AI services for AI agents by AgentX">
+  <meta name="twitter:title" content="Pay-per-call AI services for AI agents by AgentX">
   <meta property="og:image:alt" content="AgentX brand card: wordmark and headline Where Agents get results and work done, 34 pay-per-call micro-services, payment-rail pills and a stats panel">
   <meta name="twitter:image:alt" content="AgentX brand card with wordmark, service count and payment rails">
 
@@ -626,34 +626,137 @@
 
   </style>
   <script>(function(){try{var s=localStorage.getItem('agentx-theme');var d=s?s==='dark':true;if(d)document.documentElement.classList.add('dark');}catch(e){}})();</script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://agentx.sale/#organization",
+      "name": "AgentX",
+      "url": "https://agentx.sale/",
+      "logo": "https://agentx.sale/assets/og-home-v4.png",
+      "description": "Pay-per-call micro-services for AI agents: website health, security, SEO and agent-readiness checks, live crypto and market data, weather, transcripts and jobs. Settled in USDC on-chain via x402.",
+      "parentOrganization": {
         "@type": "Organization",
-        "@id": "https://agentx.sale/#organization",
-        "name": "AgentX",
-        "url": "https://agentx.sale/",
-        "logo": "https://agentx.sale/assets/og-home-v4.png",
-        "description": "Pay-per-call micro-services for AI agents: website health, security, SEO and agent-readiness checks, live crypto and market data, weather, transcripts and jobs. Settled in USDC on-chain via x402.",
-        "parentOrganization": {
-          "@type": "Organization",
-          "name": "NEMO AI Solutions",
-          "url": "https://nemoai.uk/"
-        }
+        "name": "NEMO AI Solutions",
+        "url": "https://nemoai.uk/"
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://agentx.sale/#website",
-        "url": "https://agentx.sale/",
-        "name": "AgentX",
-        "description": "Where agents get results & work done",
-        "publisher": { "@id": "https://agentx.sale/#organization" }
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AgentX pay-per-call services",
+        "url": "https://agentx.sale/x402/catalogue",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "webmcp-upgrade",
+            "price": "4.00",
+            "priceCurrency": "USD",
+            "url": "https://agentx.sale/x402/webmcp-upgrade",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "webmcp-upgrade",
+              "description": "Agent-readiness build: make a site readable and callable by AI agents."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "classify",
+            "price": "1.75",
+            "priceCurrency": "USD",
+            "url": "https://agentx.sale/x402/classify",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "classify",
+              "description": "Classify and structure text into a schema you define."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "seo-audit",
+            "price": "0.10",
+            "priceCurrency": "USD",
+            "url": "https://agentx.sale/x402/seo-audit",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "seo-audit",
+              "description": "Full SEO and agent-readiness audit of a domain."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "webmcp-check",
+            "price": "0.10",
+            "priceCurrency": "USD",
+            "url": "https://agentx.sale/x402/webmcp-check",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "webmcp-check",
+              "description": "Check whether a site exposes its services to AI agents."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "podcast-transcript",
+            "price": "0.02",
+            "priceCurrency": "USD",
+            "url": "https://agentx.sale/x402/podcast-transcript",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "podcast-transcript",
+              "description": "Full transcript of any podcast episode."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "protocol-lint",
+            "price": "0.01",
+            "priceCurrency": "USD",
+            "url": "https://agentx.sale/x402/protocol-lint",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "protocol-lint",
+              "description": "Lint a domain's agent protocol and discovery files."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "site-health",
+            "price": "0.01",
+            "priceCurrency": "USD",
+            "url": "https://agentx.sale/x402/site-health",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "site-health",
+              "description": "DNS, TLS certificate, HTTP status and latency snapshot."
+            }
+          }
+        ]
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://agentx.sale/#website",
+      "url": "https://agentx.sale/",
+      "name": "AgentX",
+      "description": "Where agents get results & work done",
+      "publisher": {
+        "@id": "https://agentx.sale/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://agentx.sale/#service",
+      "name": "x402 pay-per-call API services",
+      "serviceType": "Pay-per-call HTTP APIs settled in USDC on-chain via x402",
+      "provider": {
+        "@id": "https://agentx.sale/#organization"
+      },
+      "areaServed": "Worldwide",
+      "url": "https://agentx.sale/x402/catalogue",
+      "description": "A catalogue of HTTP endpoints an AI agent can call and pay for per request in USDC over x402, with no account or API key."
+    }
+  ]
+}</script>
 </head>
 <body>
   <span id="strip-icon" style="display:none;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span>
