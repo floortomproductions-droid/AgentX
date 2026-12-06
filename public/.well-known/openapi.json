@@ -1661,8 +1661,8 @@
         }
       },
       "post": {
-        "summary": "Same Legends Roast via POST JSON {url}",
-        "description": "Same Legends Roast via POST JSON {url}. Use case: roast a landing page — score, verdict and fixes. $0.01 per call, x402 (USDC on Base + Polygon + Solana). Free catalogue: https://agentx.sale/x402/catalogue",
+        "summary": "Same Landing Page Roast via POST JSON {url}",
+        "description": "Same Landing Page Roast via POST JSON {url}. Use case: roast a landing page — score, verdict and fixes. $0.01 per call, x402 (USDC on Base + Polygon + Solana). Free catalogue: https://agentx.sale/x402/catalogue",
         "parameters": [],
         "x-payment-info": {
           "price": {

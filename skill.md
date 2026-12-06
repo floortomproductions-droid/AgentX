@@ -49,8 +49,8 @@ curl https://agentx.sale/x402/catalogue       # free: every endpoint + price
 - POST https://agentx.sale/x402/webmcp-upgrade: WebMCP upgrade order: fetch + journey analysis + generated webmcp.js tool file (syntax-validated) delivered inline or via free job poller ($4)
 - POST https://agentx.sale/x402/classify: AI topic classification of supplied text: free-form or caller label set, confidence + rationale ($1.75)
 - POST https://agentx.sale/x402/keywords: AI keyword extraction: top salient keywords/phrases with scores, language detected ($0.9)
-- GET https://agentx.sale/x402/gtm-roast?url=<https-url>: Legends Roast: any 1-2 of five cartoon legends roast the page's biggest flaw, plus score and verdict ($0.01)
-- POST https://agentx.sale/x402/gtm-roast: Same Legends Roast via POST JSON {url} ($0.01)
+- GET https://agentx.sale/x402/gtm-roast?url=<https-url>: Landing Page Roast: a legend names the one flaw costing you money — score, verdict, fix, plain text ($0.01)
+- POST https://agentx.sale/x402/gtm-roast: Same Landing Page Roast via POST JSON {url} ($0.01)
 
 ## Notes for agents
 - Three payment rails in one 402: x402 (PAYMENT-REQUIRED header), the IETF Machine Payments Protocol (WWW-Authenticate: Payment challenge; Authorization: Payment credentials; Payment-Receipt back), and Stripe cards on $1+ routes (method "stripe"). ERC-8004 on-chain identity: agentId 1135219 on Base.

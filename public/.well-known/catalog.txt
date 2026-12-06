@@ -65,7 +65,7 @@ GET https://agentx.sale/x402/podcast-transcript?feed=<rss-url-or-apple-id>&index
 
 GET https://agentx.sale/x402/ats-job?platform=<greenhouse|lever>&company=<slug>&id=<job-id> — Full job detail from Greenhouse or Lever by id or hosted job URL: title, location, employment and the complete description ($0.01)
 
-GET https://agentx.sale/x402/gtm-roast?url=<https-url> — Legends Roast: any 1-2 of five cartoon legends roast the page's biggest flaw, plus score and verdict ($0.01)
+GET https://agentx.sale/x402/gtm-roast?url=<https-url> — Landing Page Roast: a legend names the one flaw costing you money — score, verdict, fix, plain text ($0.01)
 
 ## POST endpoints (JSON body)
 
@@ -75,5 +75,5 @@ POST https://agentx.sale/x402/classify — AI topic classification of supplied t
 
 POST https://agentx.sale/x402/keywords — AI keyword extraction: top salient keywords/phrases with scores, language detected ($0.90)
 
-POST https://agentx.sale/x402/gtm-roast — Same Legends Roast via POST JSON {url} ($0.01)
+POST https://agentx.sale/x402/gtm-roast — Same Landing Page Roast via POST JSON {url} ($0.01)
 
