@@ -1617,8 +1617,8 @@
     },
     "/x402/gtm-roast": {
       "get": {
-        "summary": "Legends Roast: any 1-2 of five cartoon legends roast the page's biggest flaw, plus scor…",
-        "description": "Legends Roast: any 1-2 of five cartoon legends roast the page's biggest flaw, plus scor…. Use case: roast a landing page — score, verdict and fixes. $0.01 per call, x402 (USDC on Base + Polygon + Solana). Free catalogue: https://agentx.sale/x402/catalogue",
+        "summary": "Landing Page Roast: a legend names the one flaw costing you money — score, verdict, fix, pla…",
+        "description": "Landing Page Roast: a legend names the one flaw costing you money — score, verdict, fix, plain text. Use case: roast a landing page — score, verdict and fixes. $0.01 per call, x402 (USDC on Base + Polygon + Solana). Free catalogue: https://agentx.sale/x402/catalogue",
         "parameters": [
           {
             "name": "url",
