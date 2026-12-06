@@ -19,7 +19,7 @@ All endpoints answer pay-per-call via x402. Catalogue (free, machine-readable): 
 - [WebMCP Upgrade](https://agentx.sale/x402/webmcp-upgrade): generated webmcp.js tool file with publish instructions (POST JSON {url}, $4.00)
 - [Classify](https://agentx.sale/x402/classify): AI topic classification of supplied text (POST JSON {text}, $1.75)
 - [Keywords](https://agentx.sale/x402/keywords): AI keyword extraction (POST JSON {text}, $0.90)
-- [Landing Page Roast](https://agentx.sale/x402/gtm-roast?url=https://floortom.com): a legend names the one flaw costing you money — score, verdict, fix, plain text (GET or POST {url}, $0.01)
+- [Landing Page Roast](https://agentx.sale/x402/gtm-roast?url=https://floortom.com): a marketing legend names the one flaw costing you money, what it costs, and the fix — score, verdict, plain text (GET or POST {url}, $0.01)
 - [Crypto Ticker](https://agentx.sale/x402/crypto-ticker?assets=btc,eth): live USD price + 24h move for up to 10 tokens ($0.01)
 - [Fear & Greed](https://agentx.sale/x402/fear-greed): crypto Fear & Greed Index with the last 7 days of history ($0.01)
 - [Gas Check](https://agentx.sale/x402/gas-check?chain=base): live gas price on Base, Ethereum, Polygon, Avalanche, Arbitrum or OP Mainnet, with USD cost of a transfer ($0.01)

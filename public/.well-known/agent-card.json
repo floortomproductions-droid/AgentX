@@ -233,8 +233,8 @@
     },
     {
       "id": "gtm-roast",
-      "name": "New Landing Page Roast",
-      "description": "A legend roasts your landing page: score, verdict and the one flaw costing you money, in plain text. GET https://agentx.sale/x402/gtm-roast?url=<url> or POST {url} ($0.01)",
+      "name": "Landing Page Roast",
+      "description": "A marketing legend reads your landing page and names the one flaw costing you money, what it costs and the fix — score out of 10 and a verdict, in plain text. GET https://agentx.sale/x402/gtm-roast?url=<url> or POST {url} ($0.01)",
       "tags": [
         "gtm",
         "roast",

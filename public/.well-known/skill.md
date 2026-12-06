@@ -49,7 +49,7 @@ curl https://agentx.sale/x402/catalogue       # free: every endpoint + price
 - POST https://agentx.sale/x402/webmcp-upgrade: WebMCP upgrade order: fetch + journey analysis + generated webmcp.js tool file (syntax-validated) delivered inline or via free job poller ($4)
 - POST https://agentx.sale/x402/classify: AI topic classification of supplied text: free-form or caller label set, confidence + rationale ($1.75)
 - POST https://agentx.sale/x402/keywords: AI keyword extraction: top salient keywords/phrases with scores, language detected ($0.9)
-- GET https://agentx.sale/x402/gtm-roast?url=<https-url>: Landing Page Roast: a legend names the one flaw costing you money — score, verdict, fix, plain text ($0.01)
+- GET https://agentx.sale/x402/gtm-roast?url=<https-url>: Landing Page Roast: a marketing legend names the one flaw costing you money, what it costs, and the fix — score, verdict, plain text ($0.01)
 - POST https://agentx.sale/x402/gtm-roast: Same Landing Page Roast via POST JSON {url} ($0.01)
 
 ## Notes for agents

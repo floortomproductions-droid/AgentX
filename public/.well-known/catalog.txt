@@ -65,7 +65,7 @@ GET https://agentx.sale/x402/podcast-transcript?feed=<rss-url-or-apple-id>&index
 
 GET https://agentx.sale/x402/ats-job?platform=<greenhouse|lever>&company=<slug>&id=<job-id> — Full job detail from Greenhouse or Lever by id or hosted job URL: title, location, employment and the complete description ($0.01)
 
-GET https://agentx.sale/x402/gtm-roast?url=<https-url> — Landing Page Roast: a legend names the one flaw costing you money — score, verdict, fix, plain text ($0.01)
+GET https://agentx.sale/x402/gtm-roast?url=<https-url> — Landing Page Roast: a marketing legend names the one flaw costing you money, what it costs, and the fix — score, verdict, plain text ($0.01)
 
 ## POST endpoints (JSON body)
 
