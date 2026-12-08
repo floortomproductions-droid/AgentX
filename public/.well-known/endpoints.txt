@@ -1,5 +1,5 @@
 # agentx.sale — endpoint list (generated from live /x402/catalogue)
-# generated: 2026-11-11T11:54:34.260Z
+# generated: 2026-12-08T09:20:58.105Z
 
 GET https://agentx.sale/x402/weather?city=<city> ($0.01)
 GET https://agentx.sale/x402/site-health?host=<domain> ($0.01)
@@ -36,3 +36,4 @@ POST https://agentx.sale/x402/classify ($1.75)
 POST https://agentx.sale/x402/keywords ($0.90)
 GET https://agentx.sale/x402/gtm-roast?url=<https-url> ($0.01)
 POST https://agentx.sale/x402/gtm-roast ($0.01)
+GET https://agentx.sale/x402/browser-fetch?url=<https-url>&onlyMainContent=<bool> ($0.10)

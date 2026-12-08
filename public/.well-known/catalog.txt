@@ -1,6 +1,6 @@
 # agentx.sale — full catalog (generated from live /x402/catalogue)
-# 35 routes / 34 services, one payment per call (x402 USDC on Base + Polygon + Solana; IETF MPP; Stripe cards on $1+ routes)
-# generated: 2026-11-11T11:54:34.258Z
+# 36 routes / 35 services, one payment per call (x402 USDC on Base + Polygon + Solana; IETF MPP; Stripe cards on $1+ routes)
+# generated: 2026-12-08T09:20:58.104Z
 # protocol: GET/POST -> 402 challenge -> settle (X-PAYMENT / MPP Authorization) -> retry -> result + Payment-Receipt
 
 ## GET endpoints
@@ -67,6 +67,8 @@ GET https://agentx.sale/x402/ats-job?platform=<greenhouse|lever>&company=<slug>&
 
 GET https://agentx.sale/x402/gtm-roast?url=<https-url> — Landing Page Roast: a marketing legend names the one flaw costing you money, what it costs, and the fix — score, verdict, plain text ($0.01)
 
+GET https://agentx.sale/x402/browser-fetch?url=<https-url>&onlyMainContent=<bool> — Browser fetch (Firecrawl): clean markdown, title and HTTP status for any public page, including JavaScript-rendered sites plain fetching cannot read. One call is one page ($0.10)
+
 ## POST endpoints (JSON body)
 
 POST https://agentx.sale/x402/webmcp-upgrade — WebMCP upgrade order: fetch + journey analysis + generated webmcp.js tool file (syntax-validated) delivered inline or via free job poller ($4.00)
@@ -75,5 +77,5 @@ POST https://agentx.sale/x402/classify — AI topic classification of supplied t
 
 POST https://agentx.sale/x402/keywords — AI keyword extraction: top salient keywords/phrases with scores, language detected ($0.90)
 
-POST https://agentx.sale/x402/gtm-roast — Same Landing Page Roast via POST JSON {url} ($0.01)
+POST https://agentx.sale/x402/gtm-roast — Landing Page Roast via POST JSON {url} — one flaw, what it costs, the fix, in plain text ($0.01)
 
