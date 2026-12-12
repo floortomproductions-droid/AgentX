@@ -1,6 +1,6 @@
 ---
 name: agentx-microservices
-description: Use when an agent needs web/site/crypto/Polymarket/email/FX data as a one-off paid call — agentx.sale sells 34 pay-per-call x402 micro-services (USDC on Base + Polygon + Solana). Load for any "get me <data> now" task without API keys.
+description: Use when an agent needs web/site/crypto/Polymarket/email/FX data as a one-off paid call — agentx.sale sells pay-per-call x402 micro-services (USDC on Base + Polygon + Solana). Load for any "get me <data> now" task without API keys.
 ---
 
 # agentx.sale micro-services (x402 pay-per-call)
@@ -50,7 +50,8 @@ curl https://agentx.sale/x402/catalogue       # free: every endpoint + price
 - POST https://agentx.sale/x402/classify: AI topic classification of supplied text: free-form or caller label set, confidence + rationale ($1.75)
 - POST https://agentx.sale/x402/keywords: AI keyword extraction: top salient keywords/phrases with scores, language detected ($0.9)
 - GET https://agentx.sale/x402/gtm-roast?url=<https-url>: Landing Page Roast: a marketing legend names the one flaw costing you money, what it costs, and the fix — score, verdict, plain text ($0.01)
-- POST https://agentx.sale/x402/gtm-roast: Same Landing Page Roast via POST JSON {url} ($0.01)
+- POST https://agentx.sale/x402/gtm-roast: Landing Page Roast via POST JSON {url} — one flaw, what it costs, the fix, in plain text ($0.01)
+- GET https://agentx.sale/x402/browser-fetch?url=<https-url>&onlyMainContent=<bool>: Browser fetch (Firecrawl): clean markdown, title and HTTP status for any public page, including JavaScript-rendered sites plain fetching cannot read. One call is one page ($0.1)
 
 ## Notes for agents
 - Three payment rails in one 402: x402 (PAYMENT-REQUIRED header), the IETF Machine Payments Protocol (WWW-Authenticate: Payment challenge; Authorization: Payment credentials; Payment-Receipt back), and Stripe cards on $1+ routes (method "stripe"). ERC-8004 on-chain identity: agentId 1135219 on Base.
