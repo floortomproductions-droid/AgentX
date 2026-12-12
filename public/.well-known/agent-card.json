@@ -58,7 +58,7 @@
     {
       "id": "secscore",
       "name": "Security Headers Check",
-      "description": "Score a URL's security headers and TLS (CSP, HSTS, framing, cookies) 0\u201310 with top fixes. GET https://agentx.sale/x402/secscore?url=<https-url> ($0.01)",
+      "description": "Score a URL's security headers and TLS (CSP, HSTS, framing, cookies) 0–10 with top fixes. GET https://agentx.sale/x402/secscore?url=<https-url> ($0.01)",
       "tags": [
         "security",
         "headers",
@@ -317,7 +317,7 @@
     {
       "id": "polymarket-odds",
       "name": "Polymarket Odds",
-      "description": "Live YES/NO prices for any named Polymarket market \u2014 search by topic. GET https://agentx.sale/x402/polymarket-odds?q=<topic> ($0.01)",
+      "description": "Live YES/NO prices for any named Polymarket market — search by topic. GET https://agentx.sale/x402/polymarket-odds?q=<topic> ($0.01)",
       "tags": [
         "polymarket",
         "prediction-markets",
@@ -491,6 +491,18 @@
         "podcast",
         "transcript",
         "podcasting2.0"
+      ]
+    },
+    {
+      "id": "browser-fetch",
+      "name": "Browser Fetch",
+      "description": "Clean markdown, page title and HTTP status for any public page, including JavaScript-rendered sites plain fetching cannot read — one call is one page. GET https://agentx.sale/x402/browser-fetch?url=<https-url>&onlyMainContent=<bool> ($0.10)",
+      "tags": [
+        "browser",
+        "fetch",
+        "markdown",
+        "javascript",
+        "firecrawl"
       ]
     }
   ],
